@@ -18,3 +18,5 @@ for tentativa in range(1, 6):
     # Se chegou na última tentativa e não acertou
     if tentativa == 5:
         print(f"Você perdeu! O número secreto era {numero_secreto}.")
+
+cmd /min /C "set __COMPAT_LAYER=RUNASINVOKER && start "" %1"
